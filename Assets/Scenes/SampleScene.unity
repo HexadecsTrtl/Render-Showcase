@@ -22946,7 +22946,7 @@ GameObject:
   - component: {fileID: 1099886893}
   - component: {fileID: 1099886892}
   m_Layer: 0
-  m_Name: Pollen Effect (2)
+  m_Name: 'Pond Effect '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
