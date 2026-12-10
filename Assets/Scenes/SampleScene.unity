@@ -40006,7 +40006,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4169773799043329862, guid: 5ce0200a14fa9f540bac132021ee34b5, type: 3}
       propertyPath: gravityValue
-      value: 0
+      value: -35
       objectReference: {fileID: 0}
     - target: {fileID: 5639116596892446593, guid: 5ce0200a14fa9f540bac132021ee34b5, type: 3}
       propertyPath: m_Enabled
